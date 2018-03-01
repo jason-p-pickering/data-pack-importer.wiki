@@ -20,6 +20,7 @@ Status of each OU's submission is below:
 # Group 2 Countries
 
 |Country|Tier 2 POC|Submitted|T1 Rejected|Resubmitted to T1|Informed of T2 Errors|Resubmitted to T2|Sent Site Tool|Received Site Tool|Imported in DATIM|
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |Burundi|Muhammad|||||||||
 |Cote d'Ivoire|Maereg|||||||||
 |Ethiopia|Scott|||||||||
