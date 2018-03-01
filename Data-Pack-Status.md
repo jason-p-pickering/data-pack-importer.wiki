@@ -19,17 +19,16 @@ Status of each OU's submission is below:
 
 # Group 2 Countries
 
-|Country|Tier 2 POC|Submitted|Passed Tier 1|Errors?(Y/N)|Sent Site Tool|Received Site Tool|Imported in DATIM|
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
-|Burundi|Muhammad|||||||
-|Cote d'Ivoire|Maereg|||||||
-|Ethiopia|Scott|||||||
-|Haiti|Maereg|||||||
-|Kenya|Muhammad|||||||
-|Malawi|Tom|||||||
-|Mozambique|David|||||||
-|Rwanda|Maereg|||||||
-|South Africa|Scott|||||||
-|Tanzania|Tom|||||||
-|Ukraine|Muhammad|||||||
-|Vietnam|David|||||||
+|Country|Tier 2 POC|Submitted|T1 Rejected|Resubmitted to T1|Informed of T2 Errors|Resubmitted to T2|Sent Site Tool|Received Site Tool|Imported in DATIM|
+|Burundi|Muhammad|||||||||
+|Cote d'Ivoire|Maereg|||||||||
+|Ethiopia|Scott|||||||||
+|Haiti|Maereg|||||||||
+|Kenya|Muhammad|||||||||
+|Malawi|Tom|||||||||
+|Mozambique|David|||||||||
+|Rwanda|Maereg|||||||||
+|South Africa|Scott|||||||||
+|Tanzania|Tom|||||||||
+|Ukraine|Muhammad|||||||||
+|Vietnam|David|||||||||
